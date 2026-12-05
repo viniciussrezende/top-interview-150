@@ -16,6 +16,10 @@ So, was this text written by an AI? 🤔 Maybe. Maybe not. Maybe I asked an AI t
 
 As for the code, rest assured: you'll be absolutely certain I wrote it. You know that weird code, with questionable variable names, an `if` nobody understands the reason for, and logic that works without anyone knowing exactly how? Yep. No AI would dare write something like that. That's my signature. ✍️
 
+### What's being solved
+
+The problems come from LeetCode's [Top Interview 150](https://leetcode.com/studyplan/top-interview-150/) study plan: 150 classic problems grouped by topic, from arrays and strings to dynamic programming. The tables below follow the same order and categories as the study plan.
+
 ### How it's organized
 
 Each problem lives in `src/<category>/<difficulty>/<problem>/`, with:
