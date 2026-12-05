@@ -1,0 +1,4 @@
+# Search in Rotated Sorted Array
+---
+
+[Link to the problem](https://leetcode.com/problems/search-in-rotated-sorted-array/description/?envType=study-plan-v2&envId=top-interview-150)

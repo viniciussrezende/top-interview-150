@@ -1,0 +1,4 @@
+# Reverse Bits
+---
+
+[Link to the problem](https://leetcode.com/problems/reverse-bits/description/?envType=study-plan-v2&envId=top-interview-150)

@@ -1,0 +1,4 @@
+# Insert Delete GetRandom O(1)
+---
+
+[Link to the problem](https://leetcode.com/problems/insert-delete-getrandom-o1/description/?envType=study-plan-v2&envId=top-interview-150)

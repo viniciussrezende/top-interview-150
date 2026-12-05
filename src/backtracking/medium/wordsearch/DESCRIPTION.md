@@ -1,0 +1,4 @@
+# Word Search
+---
+
+[Link to the problem](https://leetcode.com/problems/word-search/description/?envType=study-plan-v2&envId=top-interview-150)

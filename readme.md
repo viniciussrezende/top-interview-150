@@ -1,5 +1,28 @@
 # Programming Problems List
 
+> Sim, você leu certo: em pleno 2026, na era das IAs que escrevem código melhor que muita gente (inclusive eu), estou aqui resolvendo LeetCode na mão. rsrs 🤷
+
+Calma, não estou me preparando para nenhuma entrevista nem tentando provar nada para ninguém. Isso aqui é mais um passatempo, tipo caça-palavras, sudoku ou palavras cruzadas, só que com arrays, ponteiros e um ou outro `NullPointerException` para dar emoção.
+
+A ideia é simples:
+
+- 🧠 **Exercitar a mente**: cérebro também precisa de academia, e essa é mais barata.
+- 🔍 **Alimentar a curiosidade**: entender *por que* uma solução funciona, e não só copiar a resposta (a IA que me perdoe).
+- ☕ **Me divertir**: um problema por vez, sem pressa, de preferência com café.
+
+Se a resposta estiver errada, foi de propósito. Se estiver certa, também. 😄
+
+E aí, será que esse texto foi escrito por uma IA? 🤔 Talvez. Talvez não. Talvez eu tenha pedido para uma IA escrever um texto dizendo que não uso IA. O que eu garanto é que as soluções são minhas... pelo menos as erradas, com certeza.
+
+Agora, quanto ao código, pode ficar tranquilo: você vai ter certeza absoluta de que fui eu que escrevi. Sabe aquele código esquisito, com nome de variável duvidoso, um `if` que ninguém entende por que está ali e uma lógica que funciona sem ninguém saber exatamente como? Pois é. Nenhuma IA teria coragem de escrever algo assim. Essa é a minha assinatura. ✍️
+
+### Como está organizado
+
+Cada problema fica em `src/<categoria>/<dificuldade>/<problema>/`, com:
+
+- `<Problema>Class.java`: a minha solução (ou a tentativa dela);
+- `DESCRIPTION.md`: o enunciado e o link para o problema no LeetCode.
+
 ---
 
 ## 📁 Array / String
@@ -7,7 +30,7 @@
 | Problem | Solution | My Solution | Review? | Difficulty |
 | :--- | :---: | :---: | :---: | :---: |
 | **Merge Sorted Array** | Solution |  | [ ] | Easy |
-| **Remove Element** | Solution | [Link](https://github.com/viniciussrezende/top-interview-150/blob/main/src/arraystring/removeelements/RemoveElementsClass.java) | [❌] | Easy |
+| **Remove Element** | Solution | [Link](https://github.com/viniciussrezende/top-interview-150/blob/main/src/arraystring/easy/removeelements/RemoveElementsClass.java) | [❌] | Easy |
 | **Remove Duplicates from Sorted Array** | Solution |  | [ ] | Easy |
 | **Remove Duplicates from Sorted Array II** | Solution |  | [ ] | Medium |
 | **Majority Element** | Solution |  | [ ] | Easy |
@@ -277,7 +300,7 @@
 | Problem | Solution | My Solution | Review? | Difficulty |
 | :--- | :---: | :---: | :---: | :---: |
 | **Palindrome Number** | Solution |  | [ ] | Easy |
-| **Plus One** | Solution | [Link](https://github.com/viniciussrezende/top-interview-150/blob/main/src/math/plusone/PlusOneClass.java) | [❌] | Easy |
+| **Plus One** | Solution | [Link](https://github.com/viniciussrezende/top-interview-150/blob/main/src/math/easy/plusone/PlusOneClass.java) | [❌] | Easy |
 | **Factorial Trailing Zeroes** | Solution |  | [ ] | Medium |
 | **Sqrt(x)** | Solution |  | [ ] | Easy |
 | **Pow(x, n)** | Solution |  | [ ] | Medium |

@@ -1,0 +1,4 @@
+# Lowest Common Ancestor of a Binary Tree
+---
+
+[Link to the problem](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/?envType=study-plan-v2&envId=top-interview-150)
